@@ -1,0 +1,43 @@
+import { useState } from "react";
+
+import React from "react";
+
+const NavBar = () => {
+  const [active, setActive] = useState("#home");
+  const links = [
+    { id: "#home", name: "Home" },
+    { id: "#about", name: "About" },
+    { id: "#education", name: "Education" },
+    { id: "#skills", name: "Skills" },
+    { id: "#projects", name: "Projects" },
+    { id: "#blog", name: "Blog" },
+    { id: "#contact", name: "Contact" },
+  ];
+  return (
+    <nav className="w-full bg-white shadow-md">
+      <div className="max-w-7xl mx-auto px-8 py-4 flex justify-between">
+        <h1 className="text-3xl font-bold text-blue-600 hover:cursor-pointer">
+          VMK
+        </h1>
+        <ul className="flex space-x-10">
+          {links.map((link) => (
+            <li key={links.id}>
+              <a
+                href={links.id}
+                onClick={() => setActive(link.id)}
+                className={`pb-1 ${
+                  active === link.id
+                    ? "text-blue-600 border-b-2 border-blue-500"
+                    : "text-black hover:text-blue-700 hover:cursor-pointer"
+                }`}
+              >
+                {link.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </nav>
+  );
+};
+export default NavBar;

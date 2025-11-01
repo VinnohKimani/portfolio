@@ -1,5 +1,5 @@
 
-function App() {
+function Home() {
 
 
   return (

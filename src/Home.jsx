@@ -1,12 +1,11 @@
+import { HeroSection } from "./components/HeroSection";
 
 function Home() {
-
-
   return (
     <>
-    Hello this is my starting point making my portfolio
+      <HeroSection />
     </>
-  )
+  );
 }
 
-export default App
+export default Home;

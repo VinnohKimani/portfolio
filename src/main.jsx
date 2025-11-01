@@ -1,16 +1,17 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import { BrowserRouter } from "react-router-dom";
-import './index.css'
-import { NavigationBar } from './Nav'
-import { Home } from 'lucide-react';
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import "./index.css";
+import { NavigationBar } from "./Nav";
+import Home from "./Home";
+import { About } from "./About";
+import { Education } from "./Education";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <BrowserRouter>
-      {" "}
-      <NavigationBar />
-      <Home />
-    </BrowserRouter>
+    {" "}
+    <NavigationBar />
+    <Home />
+    <About />
+    <Education />
   </StrictMode>
 );

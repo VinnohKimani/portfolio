@@ -23,7 +23,7 @@ const NavBar = () => {
           {links.map((link) => (
             <li key={links.id}>
               <a
-                href={links.id}
+                href={link.id}
                 onClick={() => setActive(link.id)}
                 className={`pb-1 ${
                   active === link.id

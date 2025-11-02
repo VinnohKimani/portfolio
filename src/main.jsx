@@ -5,6 +5,10 @@ import { NavigationBar } from "./Nav";
 import Home from "./Home";
 import { About } from "./About";
 import { Education } from "./Education";
+import { Skills } from "./Skills";
+import Projects from "./Projects";
+import Contact from "./Contact";
+import Footer from "./Footer";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
@@ -13,5 +17,9 @@ createRoot(document.getElementById("root")).render(
     <Home />
     <About />
     <Education />
+    <Skills />
+    <Projects />
+    <Contact />
+    <Footer />
   </StrictMode>
 );

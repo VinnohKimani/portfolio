@@ -10,7 +10,7 @@ const NavBar = () => {
     { id: "#education", name: "Education" },
     { id: "#skills", name: "Skills" },
     { id: "#projects", name: "Projects" },
-    { id: "#blog", name: "Blog" },
+    // { id: "#blog", name: "Blog" },
     { id: "#contact", name: "Contact" },
   ];
   return (

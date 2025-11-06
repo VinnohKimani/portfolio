@@ -4,12 +4,14 @@ export const EducationSection = () => {
   const educations = [
     {
       id: "jkuat",
+      image: "/jkuat.png",
       name: "Jomo Kenyatta University of Agriculture and Technology",
       course: "Bachelor of Science in Business Computing",
       duration: "2024 - 2028",
     },
     {
       id: "moringa",
+      image: "/moringa-school-Logo.png",
       name: "Moringa School",
       course: "Certificate in Software Engineering",
       duration: "Feb - July 2025",
@@ -18,21 +20,34 @@ export const EducationSection = () => {
 
   return (
     <div id="education" className="bg-gray-50 pt-35 pb-35">
-      <h1 className="text-3xl text-center hover:cursor-pointer relative text-black font-bold transition-all duration-300 hover:scale-110 after:content-[''] after:block after:h-[3px] after:w-16 after:bg-black after:mx-auto after:mt-1 after:rounded-xl">
+      <h1 className="text-3xl text-center font-display hover:cursor-pointer relative text-black font-bold transition-all duration-300 hover:scale-110 after:content-[''] after:block after:h-[3px] after:w-16 after:bg-blue-600 after:mx-auto after:mt-1 after:rounded-xl">
         Education
       </h1>
 
-      <div className="mt-12 flex flex-col items-center gap-8">
+      <div className="mt-12 flex flex-col px-20 gap-8">
         {educations.map((education) => (
           <div
             key={education.id}
-            className="bg-white shadow-md hover:shadow-lg transition-all duration-300 rounded-xl p-6 w-[90%] max-w-2xl"
+            className="bg-white shadow-md hover:shadow-lg transition-all duration-300 rounded-xl p-6 w-[90%] max-w-3xl mx-auto"
           >
-            <h2 className="text-xl font-semibold text-blue-600 mb-1">
-              {education.name}
-            </h2>
-            <p className="text-gray-700 font-medium">{education.course}</p>
-            <p className="text-gray-500 italic mt-1">{education.duration}</p>
+            <div className="flex items-center gap-6">
+              <img
+                src={education.image}
+                alt={education.name}
+                className="w-20 h-20 object-contain"
+              />
+              <div>
+                <h2 className="text-4xl font-display font-extrabold  text-blue-600 mb-1">
+                  {education.name}
+                </h2>
+                <p className="text-black text-2xl font-body font-medium pt-4">
+                  {education.course}
+                </p>
+                <p className="text-black font-body italic mt-1">
+                  {education.duration}
+                </p>
+              </div>
+            </div>
           </div>
         ))}
       </div>

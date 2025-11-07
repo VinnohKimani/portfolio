@@ -9,21 +9,21 @@ export const HeroSection = () => {
   const contact = "0701804607";
 
   return (
-    <div className=" bg-gray-50 mx-auto px-20">
+    <div id="home" className=" bg-gray-50 mx-auto px-20 pt-20">
       <div className="pt-20 pb-20">
         <img
           src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=900&duration=4000&pause=500&color=5F9CFA&background=F9FAFB&width=435&lines=Hello%2C+I+am"
           alt="Typing SVG"
         />
         <h2 className="font-display md:text-3xl font-bold mb-4">{name}</h2>
-        <h1 className="font-display text-6xl text-black font-extrabold pt-4 mb-3">
+        <h1 className="font-display text-6xl text-blue-600 font-extrabold pt-4 mb-3">
           {title}
         </h1>
         <p className="font-body pt-5 max-w-xl">{pitch}</p>
       </div>
       <div className=" flex flex-wrap gap-4">
         <button className="flex items-center gap-2 border-2 border-blue-500 text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
-          Get In Touch
+          <a href="#contact">Get In Touch</a>
         </button>
 
         <button className="flex items-center gap-2 border-2 border-blue-500 text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
@@ -37,18 +37,18 @@ export const HeroSection = () => {
       </div>
       <div className="mt-15 pb-10 flex justify-center flex-wrap gap-6 text-black hover:cursor-pointer">
         <div className="flex items-center gap-2 hover:text-blue-600">
-          <MapPin size={18} className="text-blue-500" />
+          <MapPin size={18} className="text-blue-600" />
           <span>{location}</span>
         </div>
         <div className="flex items-center gap-2 hover:text-blue-600">
-          <Phone size={18} className="text-blue-500" />
+          <Phone size={18} className="text-blue-600" />
           <span>{contact}</span>
         </div>
         <a
           href="mailto:vincentmachariakimani@gmail.com"
           className="flex items-center gap-2 hover:text-blue-600"
         >
-          <Mail size={18} className="text-blue-500" />
+          <Mail size={18} className="text-blue-600" />
           <span>vincentmachariakimani@gmail.com</span>
         </a>
       </div>

@@ -8,6 +8,15 @@ export const EducationSection = () => {
       name: "Jomo Kenyatta University of Agriculture and Technology",
       course: "Bachelor of Science in Business Computing",
       duration: "2024 - 2028",
+      status: "In progress...",
+    },
+    {
+      id: "aws",
+      image: "/aws1.png",
+      name: "Amazon Web Service",
+      course: "Cloud Computing",
+      duration: "September - December 2025",
+      status: "In progress...",
     },
     {
       id: "moringa",
@@ -15,6 +24,7 @@ export const EducationSection = () => {
       name: "Moringa School",
       course: "Certificate in Software Engineering",
       duration: "Feb - July 2025",
+      status: "Completed.",
     },
   ];
 
@@ -34,7 +44,7 @@ export const EducationSection = () => {
               <img
                 src={education.image}
                 alt={education.name}
-                className="w-20 h-20 object-contain"
+                className="w-40 h-40"
               />
               <div>
                 <h2 className="text-4xl font-display font-extrabold  text-blue-600 mb-1">
@@ -45,6 +55,9 @@ export const EducationSection = () => {
                 </p>
                 <p className="text-black font-body italic mt-1">
                   {education.duration}
+                </p>
+                <p className="text-blue-600 font-body font-medium pt-4">
+                  {education.status}
                 </p>
               </div>
             </div>

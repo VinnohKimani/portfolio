@@ -50,7 +50,7 @@ export const SkillsSection = () => {
   ];
 
   return (
-    <div id="skills" className="bg-white pt-40 pb-40">
+    <div id="skills" className="bg-white pt-40 pb-40 px-20">
       <h1 className="text-3xl text-center text-black font-bold font-display transition-all duration-300 hover:scale-110 relative after:content-[''] after:block after:h-[3px] after:w-10 after:bg-blue-600 after:mx-auto after:mt-1 after:rounded-xl">
         Skills
       </h1>
@@ -69,7 +69,7 @@ export const SkillsSection = () => {
               }`}
             />
 
-            <h3 className="mt-4 text-black font-semibold text-center">
+            <h3 className="mt-4 text-blue-600 font-semibold text-center">
               {skill.skill}
             </h3>
           </div>

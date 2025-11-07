@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 import React from "react";
 
@@ -14,14 +14,14 @@ const NavBar = () => {
     { id: "#contact", name: "Contact" },
   ];
   return (
-    <nav className="w-full bg-white shadow-md">
+    <nav className="w-full fixed bg-white shadow-md">
       <div className="max-w-7xl mx-auto px-20 py-7 flex justify-between">
-        <h1 className="text-3xl font-bold text-blue-600 hover:cursor-pointer">
+        <h1 className="text-3xl font-bold font-display text-blue-600 hover:cursor-pointer">
           VMK
         </h1>
-        <ul className="flex space-x-10">
+        <ul className="flex font-body space-x-10">
           {links.map((link) => (
-            <li key={links.id}>
+            <li key={link.id}>
               <a
                 href={link.id}
                 onClick={() => setActive(link.id)}

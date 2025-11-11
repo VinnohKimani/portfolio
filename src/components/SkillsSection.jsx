@@ -49,17 +49,20 @@ export const SkillsSection = () => {
     },
   ];
 
+  //
   return (
-    <div id="skills" className="bg-white pt-40 pb-40 px-20">
-      <h1 className="text-3xl text-center text-black font-bold font-display transition-all duration-300 hover:scale-110 relative after:content-[''] after:block after:h-[3px] after:w-10 after:bg-blue-600 after:mx-auto after:mt-1 after:rounded-xl">
-        Skills
-      </h1>
+    <div id="skills" className="min-h-screen   px-20 py-16">
+      <div className="mb-12 text-center">
+        <h1 className="pt-10 text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-blue-600 after:mx-auto after:mt-1 after:rounded-xl">
+         Skills
+        </h1>
+      </div>
 
-      <div className="mt-10 grid grid-cols-3 sm:grid-cols-2 md:grid-cols-3 gap-6 place-items-center">
+      <div className="grid grid-cols-3 sm:grid-cols-2 md:grid-cols-3 gap-8 place-items-center w-full max-w-5xl">
         {skills.map((skill) => (
           <div
             key={skill.id}
-            className="bg-gray-50 border border-gray-100 shadow-md hover:shadow-xl transition-all duration-300 rounded-2xl p-6 flex flex-col items-center justify-center hover:-translate-y-2 w-40 h-40"
+            className="bg-white border border-gray-100 shadow-md hover:shadow-lg transition-all duration-300 rounded-xl p-6 flex flex-col items-center justify-center hover:-translate-y-2 w-36 h-36"
           >
             <img
               src={skill.icon}
@@ -68,8 +71,7 @@ export const SkillsSection = () => {
                 skill.skill === "React" ? "animate-spin-slow" : ""
               }`}
             />
-
-            <h3 className="mt-4 text-blue-600 font-semibold text-center">
+            <h3 className="mt-3 text-blue-600 font-medium text-center text-sm">
               {skill.skill}
             </h3>
           </div>

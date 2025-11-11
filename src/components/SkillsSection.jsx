@@ -51,10 +51,10 @@ export const SkillsSection = () => {
 
   //
   return (
-    <div id="skills" className="min-h-screen   px-20 py-16">
+    <div id="skills" className="min-h-screen px-20 py-16">
       <div className="mb-12 text-center">
         <h1 className="pt-10 text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-blue-600 after:mx-auto after:mt-1 after:rounded-xl">
-         Skills
+         My Skills
         </h1>
       </div>
 

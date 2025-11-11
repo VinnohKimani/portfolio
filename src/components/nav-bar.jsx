@@ -16,7 +16,7 @@ const NavBar = () => {
   return (
     <nav className="w-full fixed bg-white shadow-md">
       <div className="max-w-7xl mx-auto px-20 py-3 flex justify-between">
-        <h1 className="text-3xl font-bold font-display text-blue-600 hover:cursor-pointer">
+        <h1 className="text-3xl font-bold font-display text-[rgb(32,146,233)] hover:cursor-pointer">
           VMK
         </h1>
         <ul className="flex font-body space-x-10">
@@ -27,8 +27,8 @@ const NavBar = () => {
                 onClick={() => setActive(link.id)}
                 className={`pb-1 ${
                   active === link.id
-                    ? "text-blue-600 border-b-2 border-blue-500"
-                    : "text-black hover:text-blue-700 hover:cursor-pointer"
+                    ? "text-[rgb(32,146,233)] border-b-2 border-blue-500"
+                    : "text-black hover:text-[rgb(32,146,233)] hover:cursor-pointer"
                 }`}
               >
                 {link.name}

@@ -24,7 +24,7 @@ export const ProjectsSection = () => {
     <section id="projects" className="bg-gray-50 min-h-screen py-20">
       <div className="container mx-auto px-20 ">
         <h1 className="text-4xl text-center font-bold text-black font-display mb-12 hover:cursor-pointer hover:scale-110 duration-300">
-          Projects
+          My Projects
           <span className="block w-20 h-[3px] bg-blue-600 mx-auto mt-3 rounded-full"></span>
         </h1>
 
@@ -40,7 +40,7 @@ export const ProjectsSection = () => {
                 className="w-full h-64 object-cover"
               />
               <div className="p-6 flex flex-col justify-between grow">
-                <h2 className="font-display text-2xl text-blue-600 mb-3">
+                <h2 className="font-display text-2xl text-[rgb(32,146,233)] mb-3">
                   {project.title}
                 </h2>
                 <p className="text-black leading-relaxed mb-4">
@@ -50,7 +50,7 @@ export const ProjectsSection = () => {
                   href={project.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-blue-600 font-medium hover:underline"
+                  className="text-[rgb(32,146,233)] font-medium hover:underline"
                 >
                   Check it out →
                 </a>

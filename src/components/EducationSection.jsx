@@ -49,7 +49,7 @@ export const EducationSection = () => {
                 className="w-40 h-40"
               />
               <div>
-                <h2 className="text-4xl font-display font-extrabold  text-blue-600 mb-1">
+                <h2 className="text-4xl font-display font-extrabold  text-[rgb(32,146,233)] mb-1">
                   {education.name}
                 </h2>
                 <p className="text-black text-2xl font-body font-medium pt-4">
@@ -58,7 +58,7 @@ export const EducationSection = () => {
                 <p className="text-black font-body italic mt-1">
                   {education.duration}
                 </p>
-                <p className="text-blue-600 font-body font-medium pt-4">
+                <p className="text-[rgb(32,146,233)] font-body font-medium pt-4">
                   {education.status}
                 </p>
               </div>

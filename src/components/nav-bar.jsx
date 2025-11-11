@@ -15,7 +15,7 @@ const NavBar = () => {
   ];
   return (
     <nav className="w-full fixed bg-white shadow-md">
-      <div className="max-w-7xl mx-auto px-20 py-7 flex justify-between">
+      <div className="max-w-7xl mx-auto px-20 py-3 flex justify-between">
         <h1 className="text-3xl font-bold font-display text-blue-600 hover:cursor-pointer">
           VMK
         </h1>

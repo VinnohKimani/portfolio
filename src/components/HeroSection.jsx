@@ -16,7 +16,7 @@ export const HeroSection = () => {
           alt="Typing SVG"
         />
         <h2 className="font-display md:text-3xl font-bold mb-4">{name}</h2>
-        <h1 className="font-display text-6xl text-blue-600 font-extrabold pt-4 mb-3">
+        <h1 className="font-display text-6xl text-[rgb(32,146,233)] font-extrabold pt-4 mb-3">
           {title}
         </h1>
         <p className="font-body pt-5 max-w-xl">{pitch}</p>

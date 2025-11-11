@@ -1,13 +1,64 @@
 import React from "react";
 
 export const ProjectsSection = () => {
+  const projects = [
+    {
+      id: "1",
+      title: "Mash Collection Payment Platform",
+      image: "/mashcollection.png",
+      description:
+        "Mash Collection Payment Platform is an application for retailers to initiate STK push payments. The app keeps a record of key transaction details (M-Pesa code, timestamp, and phone number) for easy tracking and reconciliation.",
+      link: "https://mashcollectionmpesapayment.netlify.app/",
+    },
+    {
+      id: "2",
+      title: "Task Lister",
+      image: "/taskLister.png",
+      description:
+        "The Task Lister is a modern web app that helps users organize, track, and manage daily tasks. It supports creating, editing, completing, and deleting tasks, offering a seamless productivity experience built with React, Flask, and Tailwind CSS.",
+      link: "https://tasklistar.netlify.app/",
+    },
+  ];
+
   return (
-    <div id="projects" className="bg-gray-50 pt-20 pb-140">
-      {" "}
-      <h1 className="text-3xl text-center text-black font-bold font-display transition-all duration-300 hover:scale-110 relative after:content-[''] after:block after:h-[3px] after:w-18 after:bg-blue-600 after:mx-auto after:mt-1 after:rounded-xl">
-        Projects
-      </h1>
-      <p className="text-center"></p>
-    </div>
+    <section id="projects" className="bg-gray-50 min-h-screen py-20">
+      <div className="container mx-auto px-6 md:px-12">
+        <h1 className="text-4xl text-center font-bold text-black font-display mb-12">
+          Projects
+          <span className="block w-20 h-[3px] bg-blue-600 mx-auto mt-3 rounded-full"></span>
+        </h1>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+          {projects.map((project) => (
+            <div
+              key={project.id}
+              className="flex flex-col bg-white rounded-xl shadow-md hover:shadow-xl  overflow-hidden"
+            >
+              <img
+                src={project.image}
+                alt={project.title}
+                className="w-full h-64 object-cover"
+              />
+              <div className="p-6 flex flex-col justify-between grow">
+                <h2 className="font-display text-2xl text-blue-600 mb-3">
+                  {project.title}
+                </h2>
+                <p className="text-black leading-relaxed mb-4">
+                  {project.description}
+                </p>
+                <a
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-blue-600 font-medium hover:underline"
+                >
+                  Check it out →
+                </a>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 };

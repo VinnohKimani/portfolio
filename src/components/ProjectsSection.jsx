@@ -22,8 +22,8 @@ export const ProjectsSection = () => {
 
   return (
     <section id="projects" className="bg-gray-50 min-h-screen py-20">
-      <div className="container mx-auto px-6 md:px-12">
-        <h1 className="text-4xl text-center font-bold text-black font-display mb-12">
+      <div className="container mx-auto px-20 ">
+        <h1 className="text-4xl text-center font-bold text-black font-display mb-12 hover:cursor-pointer hover:scale-110 duration-300">
           Projects
           <span className="block w-20 h-[3px] bg-blue-600 mx-auto mt-3 rounded-full"></span>
         </h1>

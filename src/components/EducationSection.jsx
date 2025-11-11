@@ -31,7 +31,7 @@ export const EducationSection = () => {
   return (
     <div id="education" className="bg-gray-50 px-20 py-16 ">
       <div className="mb-12 text-center">
-        <h1 className="pt-10 text-4xl font-bold font-display mb-2 hover:cursor-pointer hover:scale-110 duration-300 after:content-[''] after:block after:h-[3px] after:w-15 after:bg-blue-600 after:mx-auto after:mt-1 after:rounded-xl">
+        <h1 className="pt-10 text-4xl font-bold font-display mb-2 hover:cursor-pointer hover:scale-110 duration-300 after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
           Education
         </h1>
       </div>
@@ -40,7 +40,7 @@ export const EducationSection = () => {
         {educations.map((education) => (
           <div
             key={education.id}
-            className="bg-white shadow-md hover:shadow-lg transition-all duration-300 rounded-xl p-6 w-[90%] max-w-3xl mx-auto"
+            className="bg-white shadow-md hover:shadow-lg transition-all duration-300 hover:scale-110 rounded-xl p-6 w-[90%] max-w-3xl mx-auto"
           >
             <div className="flex items-center gap-6">
               <img

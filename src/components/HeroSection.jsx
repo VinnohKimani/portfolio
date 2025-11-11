@@ -16,39 +16,45 @@ export const HeroSection = () => {
           alt="Typing SVG"
         />
         <h2 className="font-display md:text-3xl font-bold mb-4">{name}</h2>
-        <h1 className="font-display text-6xl text-[rgb(32,146,233)] font-extrabold pt-4 mb-3">
+        <h1 className="font-display  text-6xl text-[rgb(32,146,233)] font-extrabold pt-4 mb-3">
           {title}
         </h1>
         <p className="font-body pt-5 max-w-xl">{pitch}</p>
       </div>
       <div className=" flex flex-wrap gap-4">
-        <button className="flex items-center gap-2 border-2 border-blue-500 text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
+        <button className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
           <a href="#contact">Get In Touch</a>
         </button>
 
-        <button className="flex items-center gap-2 border-2 border-blue-500 text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
+        <button className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
           <Github size={18} />
-          Github
+          <a
+            href="https://github.com/VinnohKimani"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Github
+          </a>
         </button>
-        <button className="flex items-center gap-2 border-2 border-blue-500 text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
+        <button className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
           <Download size={18} />
           Download CV
         </button>
       </div>
       <div className="mt-15 pb-10 flex justify-center flex-wrap gap-6 text-black hover:cursor-pointer">
-        <div className="flex items-center gap-2 hover:text-blue-600">
-          <MapPin size={18} className="text-blue-600" />
+        <div className="flex items-center gap-2 hover:text-[rgb(32,146,233)]">
+          <MapPin size={18} className="text-[rgb(32,146,233)]" />
           <span>{location}</span>
         </div>
-        <div className="flex items-center gap-2 hover:text-blue-600">
-          <Phone size={18} className="text-blue-600" />
+        <div className="flex items-center gap-2 hover:text-[rgb(32,146,233)]">
+          <Phone size={18} className="text-[rgb(32,146,233)]" />
           <span>{contact}</span>
         </div>
         <a
           href="mailto:vincentmachariakimani@gmail.com"
-          className="flex items-center gap-2 hover:text-blue-600"
+          className="flex items-center gap-2 hover:text-[rgb(32,146,233)]"
         >
-          <Mail size={18} className="text-blue-600" />
+          <Mail size={18} className="text-[rgb(32,146,233)]" />
           <span>vincentmachariakimani@gmail.com</span>
         </a>
       </div>

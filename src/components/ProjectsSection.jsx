@@ -25,14 +25,14 @@ export const ProjectsSection = () => {
       <div className="container mx-auto px-20">
         <h1 className="text-4xl text-center pt-5 font-bold text-black font-display mb-12 hover:cursor-pointer hover:scale-110 duration-300">
           My Projects
-          <span className="block w-20 h-[3px] bg-blue-600 mx-auto mt-3 rounded-full"></span>
+          <span className="block w-20 h-[3px] bg-[rgb(32,146,233)] mx-auto mt-3 rounded-full"></span>
         </h1>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
           {projects.map((project) => (
             <div
               key={project.id}
-              className="flex flex-col bg-white rounded-xl shadow-md hover:shadow-xl  overflow-hidden"
+              className="flex flex-col bg-white rounded-xl shadow-md hover:shadow-xl duration-300 hover:scale-110  overflow-hidden"
             >
               <img
                 src={project.image}

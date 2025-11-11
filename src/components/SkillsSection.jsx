@@ -53,8 +53,8 @@ export const SkillsSection = () => {
   return (
     <div id="skills" className="min-h-screen px-20 py-16">
       <div className="mb-12 text-center">
-        <h1 className="pt-12 text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-blue-600 after:mx-auto after:mt-1 after:rounded-xl">
-         My Skills
+        <h1 className="pt-12 text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
+          My Skills
         </h1>
       </div>
 
@@ -71,7 +71,7 @@ export const SkillsSection = () => {
                 skill.skill === "React" ? "animate-spin-slow" : ""
               }`}
             />
-            <h3 className="mt-3 text-blue-600 font-medium text-center text-sm">
+            <h3 className="mt-3 text-[rgb(32,146,233)] font-medium text-center text-sm">
               {skill.skill}
             </h3>
           </div>

@@ -49,7 +49,6 @@ export const SkillsSection = () => {
     },
   ];
 
-  //
   return (
     <div id="skills" className="min-h-screen px-20 py-16">
       <div className="mb-12 text-center">

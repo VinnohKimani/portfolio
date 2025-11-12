@@ -32,7 +32,7 @@ export const ProjectsSection = () => {
           {projects.map((project) => (
             <div
               key={project.id}
-              className="flex flex-col bg-white rounded-xl shadow-md hover:shadow-xl duration-300 hover:scale-110  overflow-hidden"
+              className="flex flex-col bg-white rounded-xl shadow-md hover:shadow-xl duration-300 hover:scale-110 hover:cursor-pointer overflow-hidden"
             >
               <img
                 src={project.image}

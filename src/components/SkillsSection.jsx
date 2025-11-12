@@ -52,7 +52,7 @@ export const SkillsSection = () => {
   return (
     <div id="skills" className="min-h-screen px-20 py-16">
       <div className="mb-12 text-center">
-        <h1 className="pt-12 text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
+        <h1 className="pt-12 text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl hover:cursor-pointer hover:scale-110 transition-all duration-300">
           My Skills
         </h1>
       </div>
@@ -61,7 +61,7 @@ export const SkillsSection = () => {
         {skills.map((skill) => (
           <div
             key={skill.id}
-            className="bg-white border border-gray-100 shadow-md hover:shadow-lg transition-all duration-300 rounded-xl p-6 flex flex-col items-center justify-center hover:-translate-y-2 w-36 h-36"
+            className="bg-white border border-gray-100 shadow-md hover:cursor-pointer hover:shadow-lg transition-all duration-300 rounded-xl p-6 flex flex-col items-center justify-center hover:-translate-y-2 w-36 h-36"
           >
             <img
               src={skill.icon}

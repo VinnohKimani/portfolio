@@ -19,7 +19,7 @@ const ContactSection = () => {
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-10">
         {/* Email */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
           <Mail size={40} className="text-[#EA4335]" />
           <div className="ml-4">
             <h2 className="text-lg font-semibold font-display text-[#EA4335]">
@@ -30,7 +30,7 @@ const ContactSection = () => {
         </div>
 
         {/* GitHub */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
           <Github size={40} className="text-black" />
           <div className="ml-4">
             <h2 className="text-lg font-semibold font-display text-black">
@@ -48,7 +48,7 @@ const ContactSection = () => {
         </div>
 
         {/* Phone */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
           <Phone size={40} className="text-[#34A853]" />
           <div className="ml-4">
             <h2 className="text-lg font-semibold font-display text-[#34A853]">
@@ -59,7 +59,7 @@ const ContactSection = () => {
         </div>
 
         {/* LinkedIn */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
           <LinkedinIcon size={40} className="text-[#0077B5]" />
           <div className="ml-4">
             <h2 className="text-lg font-semibold font-display text-[#0077B5]">
@@ -77,7 +77,7 @@ const ContactSection = () => {
         </div>
 
         {/* Location */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
           <MapPin size={40} className="text-[#FBBC05]" />
           <div className="ml-4">
             <h2 className="text-lg font-semibold font-display text-[#FBBC05]">
@@ -88,7 +88,7 @@ const ContactSection = () => {
         </div>
 
         {/* Reddit */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300  p-6 hover:scale-110">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300  p-6 hover:scale-110 hover:cursor-pointer">
           <FontAwesomeIcon
             icon={faRedditAlien}
             size="2x"

@@ -40,7 +40,7 @@ export const EducationSection = () => {
         {educations.map((education) => (
           <div
             key={education.id}
-            className="bg-white shadow-md hover:shadow-lg transition-all duration-300 hover:scale-110 rounded-xl p-6 w-[90%] max-w-3xl mx-auto"
+            className="bg-white shadow-md hover:shadow-lg transition-all duration-300 hover:scale-110 rounded-xl p-6 w-[90%] max-w-3xl mx-auto hover:cursor-pointer"
           >
             <div className="flex items-center gap-6">
               <img

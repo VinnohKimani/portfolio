@@ -1,5 +1,5 @@
 import React from "react";
-import { MapPin, Phone, Mail, Download, Github } from "lucide-react";
+import { MapPin, Phone, Mail, Github } from "lucide-react";
 
 export const HeroSection = () => {
   const name = "Vincent Macharia Kimani";
@@ -37,8 +37,14 @@ export const HeroSection = () => {
           </a>
         </button>
         <button className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
-          <Download size={18} />
-          Download CV
+          <a
+            href="/VincentKimani_CV (1).pdf"
+            target="_blank"
+            rel="noopener
+          noreferrer"
+          >
+            View CV
+          </a>
         </button>
       </div>
       <div className="mt-15 pb-10 flex justify-center flex-wrap gap-6 text-black hover:cursor-pointer">

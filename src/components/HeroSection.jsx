@@ -9,43 +9,51 @@ export const HeroSection = () => {
   const contact = "0701804607";
 
   return (
-    <div id="home" className=" bg-gray-50 mx-auto px-20 pt-20">
-      <div className="pt-20 pb-20">
-        <img
-          src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=900&duration=4000&pause=500&color=5F9CFA&background=F9FAFB&width=435&lines=Hello%2C+I+am"
-          alt="Typing SVG"
-        />
-        <h2 className="font-display md:text-3xl font-bold mb-4">{name}</h2>
-        <h1 className="font-display  text-6xl text-[rgb(32,146,233)] font-extrabold pt-4 mb-3">
-          {title}
-        </h1>
-        <p className="font-body pt-5 max-w-xl">{pitch}</p>
-      </div>
-      <div className=" flex flex-wrap gap-4">
-        <button className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
-          <a href="#contact">Get In Touch</a>
-        </button>
-
-        <button className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
-          <Github size={18} />
-          <a
-            href="https://github.com/VinnohKimani"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Github
-          </a>
-        </button>
-        <button className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm">
-          <a
-            href="/VincentKimani_CV (1).pdf"
-            target="_blank"
-            rel="noopener
-          noreferrer"
-          >
-            View CV
-          </a>
-        </button>
+    <div id="home" className="bg-gray-50 mx-auto px-20 pt-20">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 pt-20">
+        <div>
+          <img
+            src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=900&duration=4000&pause=500&color=5F9CFA&background=F9FAFB&width=435&lines=Hello%2C+I'm"
+            alt="Typing SVG"
+          />
+          <h2 className="font-display md:text-3xl font-bold mb-4">{name}</h2>
+          <h1 className="font-display text-6xl text-[rgb(32,146,233)] font-extrabold pt-4 mb-3">
+            {title}
+          </h1>
+          <p className="font-body max-w-xl">{pitch}</p>
+          <div className="flex flex-wrap gap-4 mt-20">
+            <a
+              href="#contact"
+              className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm"
+            >
+              Get In Touch
+            </a>
+            <a
+              href="https://github.com/VinnohKimani"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm"
+            >
+              <Github size={18} /> Github
+            </a>
+            <a
+              href="/VincentKimani_CV (1).pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm"
+            >
+              View CV
+            </a>
+          </div>
+        </div>
+        <div className="flex justify-center">
+          <img
+            // src="/HeroSectionImage2.png"
+            src="/Hero-section-image.png"
+            alt="HeroSectionImage"
+            className="w-full max-w-md h-110 pt-4 rounded-lg"
+          />
+        </div>
       </div>
       <div className="mt-15 pb-10 flex justify-center flex-wrap gap-6 text-black hover:cursor-pointer">
         <div className="flex items-center gap-2 hover:text-[rgb(32,146,233)]">

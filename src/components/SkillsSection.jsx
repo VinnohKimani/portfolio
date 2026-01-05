@@ -57,7 +57,7 @@ export const SkillsSection = () => {
         </h1>
       </div>
 
-      <div className="grid grid-cols-3 sm:grid-cols-2 md:grid-cols-3 gap-8 place-items-center w-full max-w-5xl">
+      <div className="grid grid-cols-3  gap-8 place-items-center w-full max-w-5xl">
         {skills.map((skill) => (
           <div
             key={skill.id}

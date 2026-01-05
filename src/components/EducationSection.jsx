@@ -16,7 +16,7 @@ export const EducationSection = () => {
       name: "Amazon Web Service",
       course: "Cloud Computing",
       duration: "September - December 2025",
-      status: "In progress...",
+      status: "Completed",
     },
     {
       id: "moringa",

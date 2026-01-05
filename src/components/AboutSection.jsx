@@ -6,7 +6,7 @@ export const AboutSection = () => {
 
   return (
     <div id="about" className="bg-white px-20 pt-40 pb-40">
-      <h1 className="pt-10 text-4xl text-center font-bold font-display mb-2 hover:cursor-pointer hover:scale-110 duration-300 after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl hover:cursor-pointer">
+      <h1 className="pt-10 text-4xl text-center font-bold font-display mb-2  hover:scale-110 duration-300 after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl hover:cursor-pointer">
         About Me
       </h1>
       <div className="mt-10 max-w-3xl mx-auto bg-gray-50 shadow-lg rounded-2xl p-8 sm:p-10 transform hover:scale-[1.02] transition duration-300">

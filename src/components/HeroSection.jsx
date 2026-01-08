@@ -37,7 +37,7 @@ export const HeroSection = () => {
               <Github size={18} /> Github
             </a>
             <a
-              href="/VincentKimani_CV (1).pdf"
+              href="/VincentKimani_CV.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 border-2 border-[rgb(32,146,233)] text-black font-medium px-5 py-2 rounded-xl transition-all duration-300 hover:bg-blue-500 hover:text-white hover:scale-110 shadow-sm"

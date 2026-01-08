@@ -9,14 +9,16 @@ export const ProjectsSection = () => {
       description:
         "Mash Collection Payment Platform is an application for retailers to initiate STK push payments. The app keeps a record of key transaction details (M-Pesa code, timestamp, and phone number) for easy tracking and reconciliation.",
       link: "https://mashcollectionmpesapayment.netlify.app/",
+      githubLink:"https://github.com/VinnohKimani/taskListerFrontend"
     },
     {
       id: "2",
       title: "Task Lister",
       image: "/taskLister.png",
       description:
-        "The Task Lister is a modern web app that helps users organize, track, and manage daily tasks. It supports creating, editing, completing, and deleting tasks, offering a seamless productivity experience built with React, Flask, and Tailwind CSS.",
+        "The Task Lister is a modern mobile web app that helps users organize, track, and manage daily tasks on the go. It supports creating, editing, completing, and deleting tasks, offering a seamless mobile productivity experience built with React, Flask, and Tailwind CSS.",
       link: "https://tasklistar.netlify.app/",
+      githubLink:"https://github.com/VinnohKimani/mpesaApi-frontend-"
     },
   ];
 
@@ -46,14 +48,24 @@ export const ProjectsSection = () => {
                 <p className="text-black leading-relaxed mb-4">
                   {project.description}
                 </p>
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-[rgb(32,146,233)] font-medium hover:underline"
-                >
-                  Check it out →
-                </a>
+                <div className="flex justify-between">
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[rgb(32,146,233)] font-medium hover:underline"
+                  >
+                    Check it out →
+                  </a>
+                  <a
+                    href={project.githubLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[rgb(32,146,233)] font-medium hover:underline"
+                  >
+                    View Repo →
+                  </a>
+                </div>
               </div>
             </div>
           ))}

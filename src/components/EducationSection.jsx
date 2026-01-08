@@ -29,30 +29,30 @@ export const EducationSection = () => {
   ];
 
   return (
-    <div id="education" className="bg-gray-50 px-20 py-16 ">
+    <div id="education" className="bg-gray-50 px-20 md:py-16 ">
       <div className="mb-12 text-center">
         <h1 className="pt-10 text-4xl font-bold font-display mb-2 hover:cursor-pointer hover:scale-110 duration-300 after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
           Education
         </h1>
       </div>
 
-      <div className="mt-12 flex flex-col px-20 gap-8">
+      <div className="mt-12 flex flex-col md:px-20 gap-8">
         {educations.map((education) => (
           <div
             key={education.id}
-            className="bg-white shadow-md hover:shadow-lg transition-all duration-300 hover:scale-110 rounded-xl p-6 w-[90%] max-w-3xl mx-auto hover:cursor-pointer"
+            className="bg-white shadow-md hover:shadow-lg transition-all duration-300 hover:scale-110 rounded-xl p-6 w-[90%] md:max-w-3xl mx-auto hover:cursor-pointer"
           >
-            <div className="flex items-center gap-6">
+            <div className="md:flex  items-center gap-6">
               <img
                 src={education.image}
                 alt={education.name}
                 className="w-40 h-40"
               />
               <div>
-                <h2 className="text-4xl font-display font-extrabold  text-[rgb(32,146,233)] mb-1">
+                <h2 className="md:text-4xl font-display font-extrabold  text-[rgb(32,146,233)] mb-1">
                   {education.name}
                 </h2>
-                <p className="text-black text-2xl font-body font-medium pt-4">
+                <p className="text-black md:text-2xl font-body font-medium pt-4">
                   {education.course}
                 </p>
                 <p className="text-black font-body italic mt-1">

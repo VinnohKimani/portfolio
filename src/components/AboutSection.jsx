@@ -2,7 +2,7 @@ import React from "react";
 
 export const AboutSection = () => {
   const aboutMe =
-    "I am software developer fueled with the passion of turning ideas into real, working projects. I enjoy building applications that not only function well but also make an impact. Currnently I am polishing my skills in web development and exploring cloud computing to deepen my understanding of scalable systems while pursuing a Bachelor’s degree in Business Computing.I value discipline communication, honesty, and transparency. I believe this qualities are just as important as technical skills.I am eager to contribute to an innovative organization through impactful insights while gaining valuable professional experience";
+    "I am a software developer fueled by a passion for turning ideas into real, working projects. I enjoy building applications that not only function well but also make a tangible impact.           Currently, I am combining my web development skills with my expertise as an AWS Certified Cloud Practitioner to design scalable systems, all while pursuing a Bachelor’s degree in Business Computing. I value discipline, communication, honesty, and transparency. I believe these qualities are just as important as technical skills. I am eager to contribute to an innovative organization, utilizing my technical and cloud qualifications to deliver impactful results";
 
   return (
     <div id="about" className="bg-white px-20 pt-40 pb-40">

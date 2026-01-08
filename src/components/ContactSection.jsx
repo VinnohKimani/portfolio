@@ -12,8 +12,8 @@ const ContactSection = () => {
   const reddit = "https://www.reddit.com/user/Defiant_North6012/";
 
   return (
-    <div id="contact" className="px-10 md:px-20 pt-32  bg-white min-h-screen">
-      <h1 className="text-3xl text-center font-display text-black font-bold transition-all duration-300 hover:scale-110 relative after:content-[''] after:block after:h-[3px] after:w-16 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
+    <div id="contact" className="md:px-10 md:px-20 pt-32  bg-white min-h-screen">
+      <h1 className="md:text-3xl text-center font-display text-black font-bold transition-all duration-300 hover:scale-110 relative after:content-[''] after:block after:h-[3px] after:w-16 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
         Get In Touch
       </h1>
 

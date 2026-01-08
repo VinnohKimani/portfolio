@@ -52,12 +52,12 @@ export const SkillsSection = () => {
   return (
     <div id="skills" className="min-h-screen px-20 py-16">
       <div className="mb-12 text-center">
-        <h1 className="pt-12 text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl hover:cursor-pointer hover:scale-110 transition-all duration-300">
+        <h1 className="pt-12 md:text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl hover:cursor-pointer hover:scale-110 transition-all duration-300">
           My Skills
         </h1>
       </div>
 
-      <div className="grid grid-cols-3  gap-8 place-items-center w-full max-w-5xl">
+      <div className="grid md:grid-cols-3 grid-cols-2 gap-25 md:gap-8 place-items-center w-full max-w-5xl">
         {skills.map((skill) => (
           <div
             key={skill.id}

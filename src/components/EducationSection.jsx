@@ -31,7 +31,7 @@ export const EducationSection = () => {
   return (
     <div id="education" className="bg-gray-50 px-20 md:py-16 ">
       <div className="mb-12 text-center">
-        <h1 className="pt-10 text-4xl font-bold font-display mb-2 hover:cursor-pointer hover:scale-110 duration-300 after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
+        <h1 className="pt-10 md:text-4xl font-bold font-display mb-2 hover:cursor-pointer hover:scale-110 duration-300 after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
           Education
         </h1>
       </div>

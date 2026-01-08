@@ -5,7 +5,7 @@ export const AboutSection = () => {
     "I am a software developer fueled by a passion for turning ideas into real, working projects. I enjoy building applications that not only function well but also make a tangible impact.           Currently, I am combining my web development skills with my expertise as an AWS Certified Cloud Practitioner to design scalable systems, all while pursuing a Bachelor’s degree in Business Computing. I value discipline, communication, honesty, and transparency. I believe these qualities are just as important as technical skills. I am eager to contribute to an innovative organization, utilizing my technical and cloud qualifications to deliver impactful results";
 
   return (
-    <div id="about" className="bg-white px-6 md:px-20 py-20 md:pb-40">
+    <div id="about" className="bg-white px-6 md:px-20 py-20 md:pb-40 m-6">
       <h1 className="md:text-4xl  text-center font-bold font-display mb-10 after:content-[''] after:block after:h-[3px] after:w-16 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-2 after:rounded-xl">
         About Me
       </h1>

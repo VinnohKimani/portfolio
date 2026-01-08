@@ -9,7 +9,7 @@ export const HeroSection = () => {
   const contact = "0701804607";
 
   return (
-    <div id="home" className="bg-gray-50 mx-auto px-4 py-6 md:px-20 md:pt-20">
+    <div id="home" className="bg-gray-50 mx-auto px-4 py-6 md:px-20 md:pt-20 m-6">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 pt-20">
         <div>
           <img

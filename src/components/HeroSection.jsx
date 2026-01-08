@@ -13,7 +13,7 @@ export const HeroSection = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-10 pt-20">
         <div>
           <img
-            src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=900&duration=4000&pause=500&color=5F9CFA&background=F9FAFB&width=435&lines=Hello%2C+I'm"
+            src="https://readme-typing-svg.demolab.com?font=Merriweather&weight=900&duration=4000&pause=500&color=2092e9&background=F9FAFB&width=435&lines=Hello%2C+I'm"
             alt="Typing SVG"
           />
           <h2 className="font-display md:text-3xl font-bold mb-4">{name}</h2>

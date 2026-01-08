@@ -12,12 +12,12 @@ const ContactSection = () => {
   const reddit = "https://www.reddit.com/user/Defiant_North6012/";
 
   return (
-    <div id="contact" className="md:px-10 md:px-20 pt-32  bg-white min-h-screen">
+    <div id="contact" className="md:px-20 pt-32  bg-white min-h-screen">
       <h1 className="md:text-3xl text-center font-display text-black font-bold transition-all duration-300 hover:scale-110 relative after:content-[''] after:block after:h-[3px] after:w-16 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
         Get In Touch
       </h1>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-10">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-10 m-6">
         {/* Email */}
         <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
           <Mail size={40} className="text-[#EA4335]" />

@@ -30,7 +30,7 @@ export const ProjectsSection = () => {
           <span className="block w-20 h-[3px] bg-[rgb(32,146,233)] mx-auto mt-3 rounded-full"></span>
         </h1>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 m-6">
           {projects.map((project) => (
             <div
               key={project.id}

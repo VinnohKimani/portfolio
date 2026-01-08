@@ -36,13 +36,13 @@ export const EducationSection = () => {
         </h1>
       </div>
 
-      <div className="mt-12 flex flex-col md:px-20 gap-8">
+      <div className="mt-12 flex flex-col md:px-20 gap-8 pb-12">
         {educations.map((education) => (
           <div
             key={education.id}
             className="bg-white shadow-md hover:shadow-lg transition-all duration-300 hover:scale-110 rounded-xl p-6 w-[90%] md:max-w-3xl mx-auto hover:cursor-pointer"
           >
-            <div className="md:flex  items-center gap-6">
+            <div className="md:flex  items-center gap-6 ">
               <img
                 src={education.image}
                 alt={education.name}

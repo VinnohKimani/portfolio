@@ -75,7 +75,7 @@ const NavBar = () => {
         </button>
       </div>
       {open && (
-        <div className="md:hidden absolute top-full left-0 w-full bg-white shadow-lg border-t border-gray-100">
+        <div className="md:hidden absolute top-full left-0 w-full bg-white shadow-lg border-t border-gray-100 p-6">
           <ul className="flex flex-col space-y-4 font-body">
             {links.map((link) => (
               <li key={link.id}>

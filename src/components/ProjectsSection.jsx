@@ -9,7 +9,7 @@ export const ProjectsSection = () => {
       description:
         "Mash Collection Payment Platform is an application for retailers to initiate STK push payments. The app keeps a record of key transaction details (M-Pesa code, timestamp, and phone number) for easy tracking and reconciliation.",
       link: "https://mashcollectionmpesapayment.netlify.app/",
-      githubLink:"https://github.com/VinnohKimani/taskListerFrontend"
+      githubLink: "https://github.com/VinnohKimani/taskListerFrontend",
     },
     {
       id: "2",
@@ -18,7 +18,16 @@ export const ProjectsSection = () => {
       description:
         "The Task Lister is a modern mobile web app that helps users organize, track, and manage daily tasks on the go. It supports creating, editing, completing, and deleting tasks, offering a seamless mobile productivity experience built with React, Flask, and Tailwind CSS.",
       link: "https://tasklistar.netlify.app/",
-      githubLink:"https://github.com/VinnohKimani/mpesaApi-frontend-"
+      githubLink: "https://github.com/VinnohKimani/mpesaApi-frontend-",
+    },
+    {
+      id: "3",
+      title: "Glow Archive",
+      image: "/glowArchive.png",
+      description:
+        "Glow Archive is an information based beauty platform developed as part of a class project. It focuses on presenting skincare and beauty content with clarity, simplicity, and usability. Built using HTML and CSS, the project emphasizes clean structure, thoughtful layout, and user friendly design.",
+      link: "https://glow-archive.vercel.app/",
+      githubLink: "https://github.com/VinnohKimani/glowArchive",
     },
   ];
 

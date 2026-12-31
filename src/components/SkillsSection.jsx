@@ -44,20 +44,20 @@ export const SkillsSection = () => {
     },
     {
       id: "9",
-      skill: "git",
+      skill: "Git",
       icon: "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg",
     },
   ];
 
   return (
-    <div id="skills" className="min-h-screen px-20 py-16">
+    <div id="skills" className="min-h-screen px-6 md:px-20 py-16">
       <div className="mb-12 text-center">
-        <h1 className="pt-12 md:text-4xl font-bold font-display mb-2  after:content-[''] after:block after:h-[3px] after:w-15 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl hover:cursor-pointer hover:scale-110 transition-all duration-300">
+        <h2 className="pt-12 md:text-4xl font-bold font-display mb-2 after:content-[''] after:block after:h-[3px] after:w-16 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl hover:cursor-pointer hover:scale-105 transition-all duration-300">
           My Skills
-        </h1>
+        </h2>
       </div>
 
-      <div className="grid md:grid-cols-3 grid-cols-2 gap-6 md:gap-8 place-items-center w-full max-w-5xl">
+      <div className="grid md:grid-cols-3 grid-cols-2 gap-6 md:gap-8 place-items-center w-full max-w-5xl mx-auto">
         {skills.map((skill) => (
           <div
             key={skill.id}

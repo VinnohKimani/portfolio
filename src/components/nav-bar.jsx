@@ -2,18 +2,18 @@ import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import React from "react";
 
+const links = [
+  { id: "#home", name: "Home" },
+  { id: "#about", name: "About" },
+  { id: "#education", name: "Education" },
+  { id: "#skills", name: "Skills" },
+  { id: "#projects", name: "Projects" },
+  { id: "#contact", name: "Contact" },
+];
+
 const NavBar = () => {
   const [active, setActive] = useState("#home");
-  const[open, setOpen] = useState(false);
-
-  const links = [
-    { id: "#home", name: "Home" },
-    { id: "#about", name: "About" },
-    { id: "#education", name: "Education" },
-    { id: "#skills", name: "Skills" },
-    { id: "#projects", name: "Projects" },
-    { id: "#contact", name: "Contact" },
-  ];
+  const [open, setOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -46,9 +46,12 @@ const NavBar = () => {
   return (
     <nav className="w-full fixed bg-white shadow-md z-50">
       <div className="max-w-7xl mx-auto px-6 md:px-20 sm:px-20 py-3 flex justify-between items-center pt-6">
-        <h1 className="text-4xl font-bold font-display text-[rgb(32,146,233)] hover:cursor-pointer">
+        <a
+          href="#home"
+          className="text-4xl font-bold font-display text-[rgb(32,146,233)] hover:cursor-pointer"
+        >
           VMK
-        </h1>
+        </a>
         <ul className="hidden md:flex font-body space-x-6 ">
           {links.map((link) => (
             <li key={link.id}>
@@ -85,7 +88,7 @@ const NavBar = () => {
                   className={`block ${
                     active === link.id
                       ? "text-[rgb(32,146,233)]"
-                      : "text-blue-500 hover:text-[rgb(32,146,233)]"
+                      : "text-black hover:text-[rgb(32,146,233)]"
                   }`}
                 >
                   {link.name}

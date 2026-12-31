@@ -12,30 +12,35 @@ const ContactSection = () => {
   const reddit = "https://www.reddit.com/user/Defiant_North6012/";
 
   return (
-    <div id="contact" className="md:px-20 pt-32  bg-white min-h-screen">
-      <h1 className="md:text-3xl text-center font-display text-black font-bold transition-all duration-300 hover:scale-110 relative after:content-[''] after:block after:h-[3px] after:w-16 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
+    <div id="contact" className="md:px-20 pt-32 bg-white min-h-screen">
+      <h2 className="md:text-3xl text-center font-display text-black font-bold transition-all duration-300 hover:scale-105 relative after:content-[''] after:block after:h-[3px] after:w-16 after:bg-[rgb(32,146,233)] after:mx-auto after:mt-1 after:rounded-xl">
         Get In Touch
-      </h1>
+      </h2>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-10 m-6">
         {/* Email */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-[1.02]">
           <Mail size={40} className="text-[#EA4335]" />
           <div className="ml-4">
-            <h2 className="text-lg font-semibold font-display text-[#EA4335]">
+            <h3 className="text-lg font-semibold font-display text-[#EA4335]">
               Email
-            </h2>
-            <p className="text-gray-800 italic font-body">{email}</p>
+            </h3>
+            <a
+              href={`mailto:${email}`}
+              className="text-gray-800 italic font-body hover:text-blue-600 hover:underline break-all"
+            >
+              {email}
+            </a>
           </div>
         </div>
 
         {/* GitHub */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-[1.02]">
           <Github size={40} className="text-black" />
           <div className="ml-4">
-            <h2 className="text-lg font-semibold font-display text-black">
+            <h3 className="text-lg font-semibold font-display text-black">
               GitHub
-            </h2>
+            </h3>
             <a
               href={gitHub}
               target="_blank"
@@ -48,23 +53,28 @@ const ContactSection = () => {
         </div>
 
         {/* Phone */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-[1.02]">
           <Phone size={40} className="text-[#34A853]" />
           <div className="ml-4">
-            <h2 className="text-lg font-semibold font-display text-[#34A853]">
+            <h3 className="text-lg font-semibold font-display text-[#34A853]">
               Phone
-            </h2>
-            <p className="text-black italic font-body">{phone}</p>
+            </h3>
+            <a
+              href={`tel:${phone}`}
+              className="text-black italic font-body hover:text-blue-600 hover:underline"
+            >
+              {phone}
+            </a>
           </div>
         </div>
 
         {/* LinkedIn */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-[1.02]">
           <LinkedinIcon size={40} className="text-[#0077B5]" />
           <div className="ml-4">
-            <h2 className="text-lg font-semibold font-display text-[#0077B5]">
+            <h3 className="text-lg font-semibold font-display text-[#0077B5]">
               LinkedIn
-            </h2>
+            </h3>
             <a
               href={linkedIn}
               target="_blank"
@@ -77,27 +87,27 @@ const ContactSection = () => {
         </div>
 
         {/* Location */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-110 hover:cursor-pointer">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-[1.02]">
           <MapPin size={40} className="text-[#FBBC05]" />
           <div className="ml-4">
-            <h2 className="text-lg font-semibold font-display text-[#FBBC05]">
+            <h3 className="text-lg font-semibold font-display text-[#FBBC05]">
               Location
-            </h2>
+            </h3>
             <p className="text-black italic font-body">{location}</p>
           </div>
         </div>
 
         {/* Reddit */}
-        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300  p-6 hover:scale-110 hover:cursor-pointer">
+        <div className="flex items-center bg-white rounded-xl shadow-md hover:shadow-lg transition-all duration-300 p-6 hover:scale-[1.02]">
           <FontAwesomeIcon
             icon={faRedditAlien}
             size="2x"
             className="text-[#FF4500]"
           />
-          <div className="ml-4 transition-all duration-300  hover:scale-110">
-            <h2 className="text-lg font-semibold font-display text-[#FF4500]">
+          <div className="ml-4">
+            <h3 className="text-lg font-semibold font-display text-[#FF4500]">
               Reddit
-            </h2>
+            </h3>
             <a
               href={reddit}
               target="_blank"

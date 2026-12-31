@@ -4,7 +4,7 @@ import { MapPin, Phone, Mail, Github } from "lucide-react";
 export const HeroSection = () => {
   const name = "Vincent Macharia Kimani";
   const title = "Software Engineer";
-  const pitch = `Fueled by passion for inovation, I turn ideas to reality and problems into solutions through interactive, functional, seamless and scalable  applications.`;
+  const pitch = `Fueled by passion for innovation, I turn ideas to reality and problems into solutions through interactive, functional, seamless and scalable applications.`;
   const location = "Thika, Kiambu";
   const contact = "0701804607";
 
@@ -48,10 +48,9 @@ export const HeroSection = () => {
         </div>
         <div className="flex justify-center">
           <img
-            // src="/HeroSectionImage2.png"
             src="/Hero-section-image.png"
             alt="HeroSectionImage"
-            className="w-full max-w-md h-110 pt-4 rounded-lg"
+            className="w-full max-w-md h-auto object-contain pt-4 rounded-lg"
           />
         </div>
       </div>
@@ -60,10 +59,13 @@ export const HeroSection = () => {
           <MapPin size={18} className="text-[rgb(32,146,233)]" />
           <span>{location}</span>
         </div>
-        <div className="flex items-center gap-2 hover:text-[rgb(32,146,233)]">
+        <a
+          href={`tel:${contact}`}
+          className="flex items-center gap-2 hover:text-[rgb(32,146,233)]"
+        >
           <Phone size={18} className="text-[rgb(32,146,233)]" />
           <span>{contact}</span>
-        </div>
+        </a>
         <a
           href="mailto:vincentmachariakimani@gmail.com"
           className="flex items-center gap-2 hover:text-[rgb(32,146,233)]"
